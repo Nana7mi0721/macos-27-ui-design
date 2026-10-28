@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>macOS 27 UI — live reference</title>
+
+<!-- The design system itself. Everything below is composition, not re-implementation. -->
+<link rel="stylesheet" href="macos27.css">
+
+<style>
+/* ---------------------------------------------------------------------------
+   Demo chrome only. No design-system value is defined here — every colour,
+   radius, size and font below is read from the --mac-* custom properties that
+   macos27.css publishes (see ../tools/NAMING.md).
+   --------------------------------------------------------------------------- */
+
+html { color-scheme: light dark; }
+
+body {
+  margin: 0;
+  padding: 40px 32px 96px;
+  font-family: var(--mac-font-sans);
+  font-size: var(--mac-text-body-size);
+  line-height: var(--mac-text-body-line);
+  color: var(--mac-label-primary);
+  background: var(--mac-window-bg);
+}
+
+.page { max-width: 1080px; margin: 0 auto; }
+
+.page-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--mac-separator);
+}
+.page-head h1 {
+  margin: 0;
+  font-size: var(--mac-text-large-title-size);
+  line-height: var(--mac-text-large-title-line);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.page-head p { margin: 6px 0 0; color: var(--mac-label-secondary); }
+.page-head .controls { display: flex; gap: 8px; flex: none; }
+
+section { margin-top: 56px; }
+section > h2 {
+  margin: 0 0 4px;
+  font-size: var(--mac-text-title2-size);
+  line-height: var(--mac-text-title2-line);
+  font-weight: 600;
+}
+section > .note {
+  margin: 0 0 20px;
+  color: var(--mac-label-secondary);
+  max-width: 72ch;
+}
+section > .note code {
+  font-family: var(--mac-font-mono, ui-monospace, "SF Mono", Menlo, monospace);
+  font-size: 11px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--mac-fill-tertiary);
+}
+
+.grid { display: grid; gap: 20px; }
+.grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .grid--2, .grid--3 { grid-template-columns: minmax(0, 1fr); } }
+
+.card {
+  padding: 20px;
+  border-radius: var(--mac-radius-panel, 12px);
+  background: var(--mac-fill-quinary);
+  border: 1px solid var(--mac-separator);
+}
+.card > h3 {
+  margin: 0 0 14px;
+  font-size: var(--mac-text-subheadline-size);
+  line-height: var(--mac-text-subheadline-line);
+  font-weight: 600;
+  color: var(--mac-label-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* A row of controls, wrapped */
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.row--tight { gap: 8px; }
+.stack { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+
+.label-pair { display: flex; align-items: baseline; gap: 10px; }
+.label-pair .size {
+  font-size: 11px;
+  color: var(--mac-label-tertiary);
+  font-variant-numeric: tabular-nums;
+  min-width: 74px;
+}
+
+/* Swatch tables -------------------------------------------------------- */
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 10px; }
+.swatch {
+  border-radius: var(--mac-radius-control-regular);
+  overflow: hidden;
+  border: 1px solid var(--mac-separator);
+  background: var(--mac-window-bg);
+}
+.swatch .chip { height: 52px; }
+.swatch .meta { padding: 7px 9px; }
+.swatch .meta b { display: block; font-size: 11px; font-weight: 600; }
+.swatch .meta span {
+  display: block;
+  font-size: 10px;
+  color: var(--mac-label-secondary);
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+/* Typography specimen -------------------------------------------------- */
+.specimen { display: flex; flex-direction: column; gap: 2px; }
+.specimen .spec {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--mac-separator);
+}
+.specimen .spec:last-child { border-bottom: 0; }
+.specimen .spec .sample { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.specimen .spec .facts {
+  flex: none;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 10px;
+  color: var(--mac-label-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Shadow specimen ------------------------------------------------------ */
+.shadow-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 28px; padding: 10px 0 24px; }
+.shadow-tile {
+  height: 92px;
+  border-radius: var(--mac-radius-window);
+  background: var(--mac-window-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: var(--mac-label-secondary);
+}
+
+/* Radius specimen ------------------------------------------------------ */
+.radius-grid { display: flex; flex-wrap: wrap; gap: 22px; align-items: flex-end; }
+.radius-tile { text-align: center; font-size: 10px; color: var(--mac-label-secondary); }
+.radius-tile .box {
+  width: 74px; height: 56px;
+  margin-bottom: 8px;
+  background: var(--mac-fill-primary);
+  border: 1px solid var(--mac-separator);
+}
+
+/* Glass / material specimens need something behind them to be legible */
+.behind {
+  position: relative;
+  border-radius: var(--mac-radius-panel, 12px);
+  padding: 26px;
+  overflow: hidden;
+  background:
+    radial-gradient(90% 120% at 12% 8%,  #FF8D28 0%, transparent 58%),
+    radial-gradient(80% 110% at 88% 12%, #CB30E0 0%, transparent 55%),
+    radial-gradient(120% 130% at 50% 108%, #0088FF 0%, transparent 60%),
+    linear-gradient(150deg, #00C8B3, #6155F5);
+}
+.on-glass { color: #FFFFFF; }
+/* These specimens carry the shipped glass surface itself, so the over-glass
+   re-pointing block in macos27.css reaches the controls inside them. Do not
+   re-declare a background here: the surface is the reason the controls
+   change, and overriding it would make the claim below false. */
+.on-glass .mac-glass { padding: 20px; }
+.on-glass .mac-glass > h3 { color: rgba(255,255,255,0.7); }
+
+.material-strip { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 12px; }
+.material-tile {
+  border-radius: var(--mac-radius-control-regular);
+  padding: 14px 10px;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--mac-label-primary);
+}
+
+.token-name {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 10px;
+  color: var(--mac-label-tertiary);
+  margin-top: 6px;
+  display: block;
+}
+
+footer {
+  margin-top: 64px;
+  padding-top: 18px;
+  border-top: 1px solid var(--mac-separator);
+  color: var(--mac-label-tertiary);
+  font-size: var(--mac-text-footnote-size);
+}
+</style>
+</head>
+
+<body>
+<div class="page">
+
+  <header class="page-head">
+    <div>
+      <h1>macOS 27 UI — live reference</h1>
+      <p>Every value on this page is a <code>--mac-*</code> custom property from <code>macos27.css</code>.</p>
+    </div>
+    <div class="controls">
+      <button class="mac-button" id="density">Regular</button>
+      <button class="mac-button" id="theme">Dark</button>
+    </div>
+  </header>
+
+  <!-- ================================================================== -->
+  <section>
+    <h2>Window shell</h2>
+    <p class="note">The standard document window: a toolbar spanning the top, a sidebar below it,
+      and the content area to the right. The sidebar is its own surface with its own background —
+      it is not a coloured <code>div</code> inside the content area.</p>
+
+    <div class="mac-window">
+      <div class="mac-toolbar">
+        <button class="mac-button mac-button--small">Back</button>
+        <button class="mac-button mac-button--small">Forward</button>
+        <input class="mac-search" type="search" placeholder="Search" aria-label="Search">
+        <span style="flex:1"></span>
+        <div class="mac-segmented" role="tablist" aria-label="View">
+          <button class="mac-segmented__item" role="tab" aria-selected="true">List</button>
+          <button class="mac-segmented__item" role="tab" aria-selected="false">Grid</button>
+          <button class="mac-segmented__item" role="tab" aria-selected="false">Gallery</button>
+        </div>
+      </div>
+
+      <div style="display:flex; min-height:320px;">
+        <nav class="mac-sidebar" style="width:196px; flex:none;" aria-label="Sections">
+          <div class="mac-sidebar-item" aria-current="true">Recents</div>
+          <div class="mac-sidebar-item">Shared</div>
+          <div class="mac-sidebar-item">Favourites</div>
+          <div class="mac-separator" style="margin:6px 10px;"></div>
+          <div class="mac-sidebar-item">Applications</div>
+          <div class="mac-sidebar-item">Downloads</div>
+          <div class="mac-sidebar-item">Documents</div>
+        </nav>
+
+        <div class="mac-content" style="flex:1; padding:16px;">
+          <div class="mac-list-row">Alpha</div>
+          <div class="mac-list-row">Beta</div>
+          <div class="mac-list-row">Gamma</div>
+          <div class="mac-separator" style="margin:8px 0;"></div>
+          <div class="row">
+            <button class="mac-button mac-button--prominent">Save</button>
+            <button class="mac-button">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================== -->
+  <section>
+    <h2>Buttons</h2>
+    <p class="note">Five variants and five sizes, on the <strong>content area</strong> surface.
+      Regular is 24&nbsp;px tall — not 40. The label stays 13&nbsp;px from regular upward; only the
+      padding grows, which is why large and xlarge look roomier rather than bigger.</p>
+
+    <div class="grid grid--2">
+      <div class="card">
+        <h3>Variants — regular</h3>
+        <div class="row">
+          <button class="mac-button">Bordered</button>
+          <button class="mac-button mac-button--prominent">Prominent</button>
+          <button class="mac-button mac-button--tinted">Tinted</button>
+          <button class="mac-button mac-button--destructive">Destructive</button>
+          <button class="mac-button mac-button--borderless">Borderless</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Sizes</h3>
+        <div class="row">
+          <button class="mac-button mac-button--mini">Mini 16</button>
+          <button class="mac-button mac-button--small">Small 20</button>
+          <button class="mac-button">Regular 24</button>
+          <button class="mac-button mac-button--large">Large 28</button>
+          <button class="mac-button mac-button--xlarge">XL 36</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>States</h3>
+        <div class="row">
+          <button class="mac-button">Idle</button>
+          <button class="mac-button" data-state="hover">Hover</button>
+          <button class="mac-button" data-state="pressed">Clicked</button>
+          <button class="mac-button" disabled>Disabled</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Focus</h3>
+        <p style="margin:0 0 12px; color:var(--mac-label-secondary);">
+          A two-part halo: a 3.5&nbsp;px outer ring at 25% and a 1&nbsp;px inner line at 15%.
+          Tab to it — it appears on <code>:focus-visible</code> only, never on click.</p>
+        <div class="row">
+          <button class="mac-button" id="focusTarget">Tab to me</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================== -->
+  <section>
+    <h2>Input and selection</h2>
+    <p class="note">Text fields are wells: a slightly darker fill with a hairline border, radius
+      exactly one quarter of the height. The switch is a pill of its own width and height, with a
+      knob inset from the edge; the knob travels the difference.</p>
+
+    <div class="grid grid--3">
+      <div class="card">
+        <h3>Fields</h3>
+        <div class="stack" style="width:100%;">
+          <input class="mac-input" type="text" placeholder="Placeholder">
+          <input class="mac-input" type="text" value="Value" readonly>
+          <input class="mac-search" type="search" placeholder="Search" style="width:100%;">
+          <input class="mac-input" type="text" value="Disabled" disabled>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Toggles</h3>
+        <div class="stack">
+          <label class="mac-checkbox">
+            <input type="checkbox" checked><span class="mac-checkbox__box"></span> Checkbox
+          </label>
+          <label class="mac-checkbox">
+            <input type="checkbox" disabled><span class="mac-checkbox__box"></span> Disabled
+          </label>
+          <label class="mac-radio">
+            <input type="radio" name="demo-radio" checked><span class="mac-radio__box"></span> Radio
+          </label>
+          <label class="mac-switch-wrap">
+            <span class="mac-switch"><input type="checkbox" role="switch" checked><span class="mac-switch__knob"></span></span> Switch
+          </label>
+          <label class="mac-switch-wrap">
+            <span class="mac-switch"><input type="checkbox" role="switch"><span class="mac-switch__knob"></span></span> Off
+          </label>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Segmented · stepper · slider</h3>
+        <div class="stack">
+          <div class="mac-segmented" role="tablist">
+            <button class="mac-segmented__item" role="tab" aria-selected="true">Day</button>
+            <button class="mac-segmented__item" role="tab" aria-selected="false">Week</button>
+            <button class="mac-segmented__item" role="tab" aria-selected="false">Month</button>
+          </div>
+          <div class="mac-stepper">
+            <input class="mac-stepper__field" type="text" value="12" aria-label="Quantity">
+            <div class="mac-stepper__buttons">
+              <button class="mac-stepper__button" aria-label="Increase"></button>
+              <button class="mac-stepper__button mac-stepper__button--down" aria-label="Decrease"></button>
+            </div>
+          </div>
+          <input class="mac-slider" type="range" min="0" max="100" value="42" aria-label="Level" style="width:100%; --mac-slider-progress:42%;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================== -->
+  <section>
+    <h2>Progress</h2>
+    <p class="note">The bar is 10&nbsp;px at regular, 6&nbsp;px at small; the spinner is 32&nbsp;px and
+      16&nbsp;px. Bar and spinner are never mixed in the same region. An empty bar is a floor, not a
+      zero: 0&nbsp;% still draws 10&nbsp;px (8&nbsp;px at small).</p>
+
+    <div class="grid grid--2">
+      <div class="card">
+        <h3>Determinate</h3>
+        <div class="stack" style="width:100%;">
+          <div class="mac-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+            <div class="mac-progress__bar" style="width:0%"></div>
+          </div>
+          <div class="mac-progress" role="progressbar" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100">
+            <div class="mac-progress__bar" style="width:30%"></div>
+          </div>
+          <div class="mac-progress mac-progress--small" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+            <div class="mac-progress__bar" style="width:65%"></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Indeterminate</h3>
+        <div class="row" style="gap:20px;">
+          <div class="mac-spinner mac-spinner--regular" role="progressbar" aria-label="Loading"></div>
+          <div class="mac-spinner" role="progressbar" aria-label="Loading"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================== -->
+  <section>
+    <h2>Menus, popovers, tooltips</h2>
+    <p class="note">These are anchored surfaces. A menu is radius&nbsp;8 with a solid material; a popover
+      is radius&nbsp;20 over glass with a cartouche arrow; a tooltip is deliberately square-cornered.</p>
+
+    <div class="grid grid--3" style="align-items:start;">
+      <div class="card">
+        <h3>Menu</h3>
+        <div class="mac-menu" role="menu" style="width:100%;">
+          <button class="mac-menu-item" role="menuitem"><span class="mac-menu-item__label">New Window</span><span class="mac-menu-item__shortcut">⌘N</span></button>
+          <button class="mac-menu-item" role="menuitem"><span class="mac-menu-item__label">Open…</span><span class="mac-menu-item__shortcut">⌘O</span></button>
+          <div class="mac-separator" style="margin:4px 0;"></div>
+          <button class="mac-menu-item" role="menuitem"><span class="mac-menu-item__label">Close</span><span class="mac-menu-item__shortcut">⌘W</span></button>
+          <button class="mac-menu-item" role="menuitem" aria-disabled="true"><span class="mac-menu-item__label">Duplicate</span></button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Popover</h3>
+        <div class="mac-popover" style="width:100%;">
+          <b style="display:block; margin-bottom:6px;">Sync settings</b>
+          <p style="margin:0 0 12px; color:var(--mac-label-secondary);">
+            Over-glass appearance: fills and labels are taken from the glass branch, not the
+            content-area branch.</p>
+          <div class="row row--tight">
+            <button class="mac-button mac-button--prominent mac-button--small">Apply</button>
+            <button class="mac-button mac-button--small">Cancel</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Tooltip</h3>
+        <div class="row">
+          <button class="mac-button" aria-describedby="tt">Hover target</button>
+        </div>
+        <div class="mac-tooltip" id="tt" style="margin-top:14px; display:inline-block;">Tooltip label</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================== -->
+  <section class="behind on-glass">
+    <h2 style="color:var(--mac-label-on-accent);">Over glass</h2>
+    <p class="note" style="color:#FFFFFF; opacity:.82;">
+      The same controls, on the same components, placed inside <code>.mac-glass</code>. The button
+      fills are now the over-glass stack and the field is not the same well it was above — the
+      content-area values would be wrong here. This is the single most important structural idea in
+      the kit, and it is the container class that selects the set, not the control's own styling.</p>
+
+    <div class="grid grid--3" style="align-items:start;">
+      <div class="mac-glass">
+        <h3>Controls over glass</h3>
+        <div class="row row--tight">
+          <button class="mac-button mac-button--small">Bordered</button>
+          <button class="mac-button mac-button--prominent mac-button--small">Prominent</button>
+        </div>
+        <div style="margin-top:12px;">
+          <input class="mac-input" type="text" placeholder="Search" style="width:100%;">
+        </div>
+      </div>
+
+      <div class="mac-glass">
+        <h3>Glass surfaces</h3>
+        <div class="stack" style="width:100%;">
+          <div class="mac-glass" style="padding:12px;">Regular — Small</div>
+          <div class="mac-material" style="padding:12px;">Material — Regular</div>
+        </div>
+      </div>
+
+      <div class="mac-glass">
+        <h3>Material weights</h3>
+        <div class="material-strip" style="grid-template-columns:repeat(2,minmax(0,1fr));">
+          <div class="material-tile mac-material">Ultra Thin</div>
+          <div class="material-tile mac-material">Thin</div>
+          <div class="material-tile mac-material">Regular</div>
+          <div class="material-tile mac-material">Thick</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================== -->
+  <section>
+    <h2>Materials</h2>
+    <p class="note">Five weights per theme. The value is a fill with alpha, meant to be composited over
+      content — never a flat replacement colour.</p>
+    <div class="material-strip">
+      <div class="material-tile" style="background:var(--mac-material-light-ultra-thin); color:#000;">Ultra Thin<span class="token-name">--mac-material-light-ultra-thin</span></div>
+      <div class="material-tile" style="background:var(--mac-material-light-thin); color:#000;">Thin<span class="token-name">--mac-material-light-thin</span></div>
+      <div class="material-tile" style="background:var(--mac-material-light-regular); color:#000;">Regular<span class="token-name">--mac-material-light-regular</span></div>
+      <div class="material-tile" style="background:var(--mac-material-light-thick); color:#000;">Thick<span class="token-name">--mac-material-light-thick</span></div>
+      <div class="material-tile" style="background:var(--mac-material-light-ultra-thick); color:#000;">Ultra Thick<span class="token-name">--mac-material-light-ultra-thick</span></div>
+    </div>
+  </section>
+
+  <!-- ================================================================== -->
+  <section>
+    <h2>Colour</h2>
+    <p class="note">Labels are an alpha ladder over whatever is behind them, not a set of greys.
+      That is what lets the same component work on the content area and over glass.</p>
+
+    <div class="card" style="margin-bottom:20px;">
+      <h3>Label ladder</h3>
+      <div class="stack">
+        <div class="label-pair"><span class="size">primary</span><span style="color:var(--mac-label-primary)">The quick brown fox</span></div>
+        <div class="label-pair"><span class="size">secondary</span><span style="color:var(--mac-label-secondary)">The quick brown fox</span></div>
+        <div class="label-pair"><span class="size">tertiary</span><span style="color:var(--mac-label-tertiary)">The quick brown fox</span></div>
+        <div class="label-pair"><span class="size">quaternary</span><span style="color:var(--mac-label-quaternary)">The quick brown fox</span></div>
+        <div class="label-pair"><span class="size">quinary</span><span style="color:var(--mac-label-quinary)">The quick brown fox</span></div>
+        <div class="label-pair"><span class="size">seximal</span><span style="color:var(--mac-label-seximal)">The quick brown fox</span></div>
+      </div>
+      <div class="row" style="margin-top:18px;">
+        <span style="color:var(--mac-accent); font-weight:600;">Accent</span>
+        <span style="color:var(--mac-destructive); font-weight:600;">Destructive</span>
+      </div>
+    </div>
+
+    <div class="swatches">
+      <div class="swatch"><div class="chip" style="background:var(--mac-red)"></div><div class="meta"><b>Red</b><span>--mac-red</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-orange)"></div><div class="meta"><b>Orange</b><span>--mac-orange</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-yellow)"></div><div class="meta"><b>Yellow</b><span>--mac-yellow</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-green)"></div><div class="meta"><b>Green</b><span>--mac-green</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-mint)"></div><div class="meta"><b>Mint</b><span>--mac-mint</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-teal)"></div><div class="meta"><b>Teal</b><span>--mac-teal</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-cyan)"></div><div class="meta"><b>Cyan</b><span>--mac-cyan</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-blue)"></div><div class="meta"><b>Blue (accent)</b><span>--mac-blue</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-indigo)"></div><div class="meta"><b>Indigo</b><span>--mac-indigo</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-purple)"></div><div class="meta"><b>Purple</b><span>--mac-purple</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-pink)"></div><div class="meta"><b>Pink</b><span>--mac-pink</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-brown)"></div><div class="meta"><b>Brown</b><span>--mac-brown</span></div></div>
+
+      <div class="swatch"><div class="chip" style="background:var(--mac-fill-primary)"></div><div class="meta"><b>Fill primary</b><span>--mac-fill-primary</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-fill-secondary)"></div><div class="meta"><b>Fill secondary</b><span>--mac-fill-secondary</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-fill-tertiary)"></div><div class="meta"><b>Fill tertiary</b><span>--mac-fill-tertiary</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--mac-fill-quaternary)"></div><div class="meta"><b>Fill quaternary</b><span>--mac-fill-quaternary</span></div></div>
+    </div>
+  </section>
+
+  <!-- ================================================================== -->
+  <section>
+    <h2>Type scale</h2>
+    <p class="note">Eleven styles. Body is 13&nbsp;/&nbsp;16 — macOS text is small and
+      tightly led compared with web defaults. Loose and tight leading are the base line-height
+      ±&nbsp;2&nbsp;px, not separate scale steps.</p>
+
+    <div class="card">
+      <div class="specimen">
+        <div class="spec"><span class="sample" style="font-size:var(--mac-text-large-title-size); line-height:var(--mac-text-large-title-line); font-weight:600;">Large Title</span><span class="facts">26 / 32</span></div>
+        <div class="spec"><span class="sample" style="font-size:var(--mac-text-title1-size); line-height:var(--mac-text-title1-line); font-weight:600;">Title 1</span><span class="facts">22 / 26</span></div>
+        <div class="spec"><span class="sample" style="font-size:var(--mac-text-title2-size); line-height:var(--mac-text-title2-line); font-weight:600;">Title 2</span><span class="facts">17 / 22</span></div>
+        <div class="spec"><span class="sample" style="font-size:var(--mac-text-title3-size); line-height:var(--mac-text-title3-line); font-weight:600;">Title 3</span><span class="facts">15 / 20</span></div>
+        <div class="spec"><span class="sample" style="font-size:var(--mac-text-headline-size); line-height:var(--mac-text-headline-line); font-weight:700;">Headline</span><span class="facts">13 / 16 bold</span></div>
+        <div class="spec"><span class="sample" style="font-size:var(--mac-text-body-size); line-height:var(--mac-text-body-line);">Body — the workhorse style for interface text</span><span class="facts">13 / 16</span></div>
+        <div class="spec"><span class="sample" style="font-size:var(--mac-text-callout-size); line-height:var(--mac-text-callout-line);">Callout</span><span class="facts">12 / 15</span></div>
+        <div class="spec"><span class="sample" style="font-size:var(--mac-text-subheadline-size); line-height:var(--mac-text-subheadline-line);">Subheadline</span><span class="facts">11 / 14</span></div>
+        <div class="spec"><span class="sample" style="font-size:var(--mac-text-footnote-size); line-height:var(--mac-text-footnote-line);">Footnote</span><span class="facts">10 / 13</span></div>
+        <div class="spec"><span class="sample" style="font-size:var(--mac-text-caption1-size); line-height:var(--mac-text-caption1-line); color:var(--mac-label-secondary);">Caption 1</span><span class="facts">10 / 13</span></div>
+        <div class="spec"><span class="sample" style="font-size:var(--mac-text-caption2-size); line-height:var(--mac-text-caption2-line); color:var(--mac-label-tertiary);">Caption 2</span><span class="facts">10 / 13</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================== -->
+  <section>
+    <h2>Depth</h2>
+    <p class="note">Shadows are multi-layer and directional, and several use <em>negative</em> spread —
+      that is how the kit builds an edge rim rather than a soft drop. A single
+      <code>box-shadow: 0 2px 8px rgba(0,0,0,.2)</code> is the giveaway.</p>
+
+    <div class="shadow-grid">
+      <div class="shadow-tile" style="box-shadow:var(--mac-shadow-window-active)">window · active</div>
+      <div class="shadow-tile" style="box-shadow:var(--mac-shadow-window-inactive)">window · inactive</div>
+      <div class="shadow-tile" style="box-shadow:var(--mac-shadow-panel)">panel</div>
+      <div class="shadow-tile mac-popover">popover</div>
+    </div>
+  </section>
+
+  <!-- ================================================================== -->
+  <section>
+    <h2>Radii</h2>
+    <p class="note">A well's radius is exactly one quarter of its height. Buttons follow the same
+      ladder up to regular and then go to a pill. These are measured, not chosen — do not round them
+      up for a softer look.</p>
+
+    <div class="radius-grid">
+      <div class="radius-tile"><div class="box" style="border-radius:var(--mac-radius-control-mini)"></div>4<span class="token-name">mini</span></div>
+      <div class="radius-tile"><div class="box" style="border-radius:var(--mac-radius-control-small)"></div>5<span class="token-name">small</span></div>
+      <div class="radius-tile"><div class="box" style="border-radius:var(--mac-radius-control-regular)"></div>6<span class="token-name">regular</span></div>
+      <div class="radius-tile"><div class="box" style="border-radius:var(--mac-radius-control-large)"></div>7<span class="token-name">large</span></div>
+      <div class="radius-tile"><div class="box" style="border-radius:var(--mac-radius-control-xlarge)"></div>9<span class="token-name">xlarge</span></div>
+      <div class="radius-tile"><div class="box" style="border-radius:var(--mac-radius-menu)"></div>8<span class="token-name">menu</span></div>
+      <div class="radius-tile"><div class="box" style="border-radius:var(--mac-radius-window)"></div>16<span class="token-name">window</span></div>
+      <div class="radius-tile"><div class="box" style="border-radius:var(--mac-radius-popover)"></div>20<span class="token-name">popover</span></div>
+      <div class="radius-tile"><div class="box" style="border-radius:var(--mac-radius-alert)"></div>26<span class="token-name">alert</span></div>
+      <div class="radius-tile"><div class="box" style="border-radius:9999px"></div>pill<span class="token-name">pill</span></div>
+    </div>
+  </section>
+
+  <footer>
+    Generated from <code>Apple macOS 27 UI Kit.sketch</code> (4,688 symbols, 37 pages) and
+    <code>apple-macos-27-ui-kit.tokens.json</code> (676 tokens). See <code>../references/07-verification.md</code>
+    for the conformance checklist.
+  </footer>
+</div>
+
+<script>
+// Theme toggle — exercises the [data-theme] branch of macos27.css.
+const themeBtn = document.getElementById('theme');
+function currentTheme() { return document.documentElement.getAttribute('data-theme') || 'light'; }
+function applyTheme(t) {
+  document.documentElement.setAttribute('data-theme', t);
+  themeBtn.textContent = t === 'dark' ? 'Light' : 'Dark';
+}
+themeBtn.addEventListener('click', () => applyTheme(currentTheme() === 'dark' ? 'light' : 'dark'));
+// Start in light rather than following the OS: this page is a reference, and a reader
+// comparing two screenshots should not have to guess which theme they are looking at.
+// The button flips it; an app should instead let macos27.css follow prefers-color-scheme.
+applyTheme('light');
+
+// Density toggle — flips the demo between the regular and small control ladders by
+// rewriting the composed --mac-control-* aliases. The per-size properties are untouched.
+const densityBtn = document.getElementById('density');
+const sizes = ['mini', 'small', 'regular', 'large', 'xlarge'];
+const order = ['regular', 'small', 'mini', 'large', 'xlarge'];
+let sizeIndex = 0;
+densityBtn.addEventListener('click', () => {
+  sizeIndex = (sizeIndex + 1) % order.length;
+  const s = order[sizeIndex];
+  const rs = getComputedStyle(document.documentElement);
+  const root = document.documentElement.style;
+  root.setProperty('--mac-control-height', rs.getPropertyValue('--mac-control-height-' + s));
+  root.setProperty('--mac-control-font',   rs.getPropertyValue('--mac-control-font-' + s));
+  root.setProperty('--mac-control-pad-x',  rs.getPropertyValue('--mac-control-pad-x-' + s));
+  densityBtn.textContent = s.charAt(0).toUpperCase() + s.slice(1);
+});
+
+// Checkbox, radio and switch are real <input> elements, so the browser already owns their
+// state and keyboard behaviour — the stylesheet reads :checked, :disabled and :focus-visible
+// off the input. Nothing to wire here.
+
+document.querySelectorAll('.mac-segmented').forEach(group => {
+  group.querySelectorAll('[role="tab"]').forEach(tab => {
+    tab.addEventListener('click', () => {
+      group.querySelectorAll('[role="tab"]').forEach(t => t.setAttribute('aria-selected', 'false'));
+      tab.setAttribute('aria-selected', 'true');
+    });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,6617 @@
+{
+  "$name": "macOS 27 UI Kit — design tokens",
+  "$version": "1.0.0",
+  "$description": "Canonical macOS 27 (Liquid Glass) design tokens for agent-driven front-end work. Colors are extracted verbatim from apple-macos-27-ui-kit.tokens.json; geometry is measured from the 4,688 symbols of Apple macOS 27 UI Kit.sketch. Do not round, guess or substitute values.",
+  "$provenance": {
+    "tokens": "apple-macos-27-ui-kit.tokens.json — 676 leaf tokens, 29 groups",
+    "kit": "Apple macOS 27 UI Kit.sketch — Sketch 2026.2, 37 pages, 4,688 symbols",
+    "fonts": "SF Pro (SFPro-Regular / -Medium / -Semibold / -Bold / -Heavy)",
+    "note": "Every corner in the kit uses smoothing 0.6 = Apple continuous (squircle) corners. CSS approximates this with superellipse() or a 1.2x larger border-radius."
+  },
+  "$modes": [
+    "light",
+    "dark"
+  ],
+  "color": {
+    "accent": "blue",
+    "system": {
+      "1 Red": {
+        "light": "#FF383C",
+        "dark": "#FF4245",
+        "lightVibrant": "#F52F32",
+        "darkVibrant": "#FF4747"
+      },
+      "10 Purple": {
+        "light": "#CB30E0",
+        "dark": "#DB34F2",
+        "lightVibrant": "#B72BC9",
+        "darkVibrant": "#E647FC"
+      },
+      "11 Pink": {
+        "light": "#FF2D55",
+        "dark": "#FF375F",
+        "lightVibrant": "#F5234B",
+        "darkVibrant": "#FF4169"
+      },
+      "12 Brown": {
+        "light": "#AC7F5E",
+        "dark": "#B78A66",
+        "lightVibrant": "#9E7354",
+        "darkVibrant": "#C29672"
+      },
+      "2 Orange": {
+        "light": "#FF8D28",
+        "dark": "#FF9230",
+        "lightVibrant": "#F58625",
+        "darkVibrant": "#FF9E33"
+      },
+      "3 Yellow": {
+        "light": "#FFCC00",
+        "dark": "#FFD600",
+        "lightVibrant": "#F5C200",
+        "darkVibrant": "#FFE014"
+      },
+      "4 Green": {
+        "light": "#34C759",
+        "dark": "#30D158",
+        "lightVibrant": "#26BF4D",
+        "darkVibrant": "#3BDB63"
+      },
+      "5 Mint": {
+        "light": "#00C8B3",
+        "dark": "#00DAC3",
+        "lightVibrant": "#00BDA9",
+        "darkVibrant": "#2DE0CD"
+      },
+      "6 Teal": {
+        "light": "#00C3D0",
+        "dark": "#00D2E0",
+        "lightVibrant": "#00B3BF",
+        "darkVibrant": "#2DD7E0"
+      },
+      "7 Cyan": {
+        "light": "#00C0E8",
+        "dark": "#3CD3FE",
+        "lightVibrant": "#00ABCF",
+        "darkVibrant": "#47D8FC"
+      },
+      "8 Blue": {
+        "light": "#0088FF",
+        "dark": "#0091FF",
+        "lightVibrant": "#0078F0",
+        "darkVibrant": "#0A99FF"
+      },
+      "9 Indigo": {
+        "light": "#6155F5",
+        "dark": "#6D7CFF",
+        "lightVibrant": "#5C50E6",
+        "darkVibrant": "#7163FF"
+      }
+    },
+    "label": {
+      "light": {
+        "primary": "rgba(0, 0, 0, 0.85)",
+        "secondary": "rgba(0, 0, 0, 0.5)",
+        "tertiary": "rgba(0, 0, 0, 0.25)",
+        "quaternary": "rgba(0, 0, 0, 0.1)",
+        "quinary": "rgba(0, 0, 0, 0.05)",
+        "seximal": "rgba(0, 0, 0, 0.03)"
+      },
+      "dark": {
+        "primary": "#FFFFFF",
+        "secondary": "rgba(255, 255, 255, 0.55)",
+        "tertiary": "rgba(255, 255, 255, 0.25)",
+        "quaternary": "rgba(255, 255, 255, 0.1)",
+        "quinary": "rgba(255, 255, 255, 0.05)",
+        "seximal": "rgba(255, 255, 255, 0.03)"
+      }
+    },
+    "labelVibrant": {
+      "light": {
+        "primary": "#363636",
+        "secondary": "#737373",
+        "tertiary": "#B3B3B3",
+        "quaternary": "#D9D9D9",
+        "quinary": "#E6E6E6",
+        "seximal": "#FAFAFA"
+      },
+      "dark": {
+        "primary": "rgba(255, 255, 255, 0.96)",
+        "secondary": "#8A8A8A",
+        "tertiary": "#4D4D4D",
+        "quaternary": "#262626",
+        "quinary": "#121212"
+      }
+    },
+    "fill": {
+      "light": {
+        "primary": "rgba(0, 0, 0, 0.1)",
+        "secondary": "rgba(0, 0, 0, 0.08)",
+        "tertiary": "rgba(0, 0, 0, 0.05)",
+        "quatenary": "rgba(0, 0, 0, 0.03)",
+        "quinary": "rgba(0, 0, 0, 0.02)"
+      },
+      "dark": {
+        "primary": "rgba(255, 255, 255, 0.1)",
+        "secondary": "rgba(255, 255, 255, 0.08)",
+        "tertiary": "rgba(255, 255, 255, 0.05)",
+        "quatenary": "rgba(255, 255, 255, 0.03)",
+        "quinary": "rgba(255, 255, 255, 0.02)"
+      }
+    },
+    "fillVibrant": {
+      "light": {
+        "primary": "rgba(0, 0, 0, 0.15)",
+        "secondary": "rgba(0, 0, 0, 0.07)",
+        "tertiary": "rgba(0, 0, 0, 0.05)",
+        "quatenary": "rgba(0, 0, 0, 0.03)",
+        "quinary": "rgba(0, 0, 0, 0.02)"
+      },
+      "dark": {
+        "primary": "rgba(255, 255, 255, 0.14)",
+        "secondary": "rgba(255, 255, 255, 0.08)",
+        "tertiary": "rgba(255, 255, 255, 0.05)",
+        "quatenary": "rgba(255, 255, 255, 0.04)",
+        "quinary": "rgba(255, 255, 255, 0.03)"
+      }
+    },
+    "separator": {
+      "light": "rgba(60, 60, 67, 0.29)",
+      "dark": "rgba(255, 255, 255, 0.29)"
+    },
+    "gray": {
+      "light": {
+        "black": "#000000",
+        "grey": "#8E8E93",
+        "white": "#FFFFFF"
+      },
+      "dark": {
+        "black": "#000000",
+        "grey": "#98989D",
+        "white": "#FFFFFF"
+      }
+    },
+    "background": {
+      "window": {
+        "light": "#FFFFFF",
+        "dark": "#1E1E1E"
+      },
+      "sidebar": {
+        "light": {
+          "active": "rgba(250, 250, 250, 0.8)",
+          "inactive": "#F4F4F4"
+        },
+        "dark": {
+          "active": "rgba(12, 12, 12, 0.85)",
+          "inactive": "rgba(46, 46, 46, 0.85)"
+        }
+      }
+    }
+  },
+  "typography": {
+    "largeTitle": {
+      "fontFamily": "SF Pro",
+      "fontStack": "\"SF Pro Text\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"Segoe UI Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "fontSize": 26,
+      "weight": 400,
+      "weightName": "regular",
+      "weightEmphasized": 700,
+      "weightEmphasizedName": "bold",
+      "lineHeight": 32,
+      "lineHeightLoose": 34,
+      "lineHeightTight": 30,
+      "lineHeightUnitless": 1.230769,
+      "letterSpacing": 0,
+      "color": {
+        "light": "rgba(0, 0, 0, 0.85)",
+        "dark": "rgba(0, 0, 0, 0.85)"
+      }
+    },
+    "title1": {
+      "fontFamily": "SF Pro",
+      "fontStack": "\"SF Pro Text\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"Segoe UI Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "fontSize": 22,
+      "weight": 400,
+      "weightName": "regular",
+      "weightEmphasized": 700,
+      "weightEmphasizedName": "bold",
+      "lineHeight": 26,
+      "lineHeightLoose": 28,
+      "lineHeightTight": 24,
+      "lineHeightUnitless": 1.181818,
+      "letterSpacing": 0,
+      "color": {
+        "light": "rgba(0, 0, 0, 0.85)",
+        "dark": "rgba(0, 0, 0, 0.85)"
+      }
+    },
+    "title2": {
+      "fontFamily": "SF Pro",
+      "fontStack": "\"SF Pro Text\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"Segoe UI Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "fontSize": 17,
+      "weight": 400,
+      "weightName": "regular",
+      "weightEmphasized": 700,
+      "weightEmphasizedName": "bold",
+      "lineHeight": 22,
+      "lineHeightLoose": 24,
+      "lineHeightTight": 20,
+      "lineHeightUnitless": 1.294118,
+      "letterSpacing": 0,
+      "color": {
+        "light": "rgba(0, 0, 0, 0.85)",
+        "dark": "rgba(0, 0, 0, 0.85)"
+      }
+    },
+    "title3": {
+      "fontFamily": "SF Pro",
+      "fontStack": "\"SF Pro Text\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"Segoe UI Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "fontSize": 15,
+      "weight": 400,
+      "weightName": "regular",
+      "weightEmphasized": 600,
+      "weightEmphasizedName": "semibold",
+      "lineHeight": 20,
+      "lineHeightLoose": 22,
+      "lineHeightTight": 18,
+      "lineHeightUnitless": 1.333333,
+      "letterSpacing": 0,
+      "color": {
+        "light": "rgba(0, 0, 0, 0.85)",
+        "dark": "rgba(0, 0, 0, 0.85)"
+      }
+    },
+    "headline": {
+      "fontFamily": "SF Pro",
+      "fontStack": "\"SF Pro Text\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"Segoe UI Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "fontSize": 13,
+      "weight": 700,
+      "weightName": "bold",
+      "weightEmphasized": 800,
+      "weightEmphasizedName": "heavy",
+      "lineHeight": 16,
+      "lineHeightLoose": 18,
+      "lineHeightTight": 14,
+      "lineHeightUnitless": 1.230769,
+      "letterSpacing": 0,
+      "color": {
+        "light": "rgba(0, 0, 0, 0.85)",
+        "dark": "rgba(0, 0, 0, 0.85)"
+      }
+    },
+    "body": {
+      "fontFamily": "SF Pro",
+      "fontStack": "\"SF Pro Text\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"Segoe UI Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "fontSize": 13,
+      "weight": 400,
+      "weightName": "regular",
+      "weightEmphasized": 600,
+      "weightEmphasizedName": "semibold",
+      "lineHeight": 16,
+      "lineHeightLoose": 18,
+      "lineHeightTight": 14,
+      "lineHeightUnitless": 1.230769,
+      "letterSpacing": 0,
+      "color": {
+        "light": "rgba(0, 0, 0, 0.85)",
+        "dark": "rgba(0, 0, 0, 0.85)"
+      }
+    },
+    "callout": {
+      "fontFamily": "SF Pro",
+      "fontStack": "\"SF Pro Text\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"Segoe UI Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "fontSize": 12,
+      "weight": 400,
+      "weightName": "regular",
+      "weightEmphasized": 600,
+      "weightEmphasizedName": "semibold",
+      "lineHeight": 15,
+      "lineHeightLoose": 17,
+      "lineHeightTight": 13,
+      "lineHeightUnitless": 1.25,
+      "letterSpacing": 0,
+      "color": {
+        "light": "rgba(0, 0, 0, 0.85)",
+        "dark": "rgba(0, 0, 0, 0.85)"
+      }
+    },
+    "subheadline": {
+      "fontFamily": "SF Pro",
+      "fontStack": "\"SF Pro Text\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"Segoe UI Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "fontSize": 11,
+      "weight": 400,
+      "weightName": "regular",
+      "weightEmphasized": 600,
+      "weightEmphasizedName": "semibold",
+      "lineHeight": 14,
+      "lineHeightLoose": 16,
+      "lineHeightTight": 12,
+      "lineHeightUnitless": 1.272727,
+      "letterSpacing": 0,
+      "color": {
+        "light": "rgba(0, 0, 0, 0.85)",
+        "dark": "rgba(0, 0, 0, 0.85)"
+      }
+    },
+    "footnote": {
+      "fontFamily": "SF Pro",
+      "fontStack": "\"SF Pro Text\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"Segoe UI Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "fontSize": 10,
+      "weight": 400,
+      "weightName": "regular",
+      "weightEmphasized": 600,
+      "weightEmphasizedName": "semibold",
+      "lineHeight": 13,
+      "lineHeightLoose": 15,
+      "lineHeightTight": 11,
+      "lineHeightUnitless": 1.3,
+      "letterSpacing": 0,
+      "color": {
+        "light": "rgba(0, 0, 0, 0.85)",
+        "dark": "rgba(0, 0, 0, 0.85)"
+      }
+    },
+    "caption1": {
+      "fontFamily": "SF Pro",
+      "fontStack": "\"SF Pro Text\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"Segoe UI Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "fontSize": 10,
+      "weight": 400,
+      "weightName": "regular",
+      "weightEmphasized": 600,
+      "weightEmphasizedName": "semibold",
+      "lineHeight": 13,
+      "lineHeightLoose": 15,
+      "lineHeightTight": 11,
+      "lineHeightUnitless": 1.3,
+      "letterSpacing": 0,
+      "color": {
+        "light": "rgba(0, 0, 0, 0.85)",
+        "dark": "rgba(0, 0, 0, 0.85)"
+      }
+    },
+    "caption2": {
+      "fontFamily": "SF Pro",
+      "fontStack": "\"SF Pro Text\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"Segoe UI Variable\", \"Segoe UI\", system-ui, sans-serif",
+      "fontSize": 10,
+      "weight": 400,
+      "weightName": "regular",
+      "weightEmphasized": 600,
+      "weightEmphasizedName": "semibold",
+      "lineHeight": 13,
+      "lineHeightLoose": 15,
+      "lineHeightTight": 11,
+      "lineHeightUnitless": 1.3,
+      "letterSpacing": 0,
+      "color": {
+        "light": "rgba(0, 0, 0, 0.85)",
+        "dark": "rgba(0, 0, 0, 0.85)"
+      }
+    }
+  },
+  "appearance": {
+    "$note": "Verbatim control-appearance token trees with colors resolved. `onContentArea` = controls on an opaque content surface; `onGlass` = the same controls when they sit on a Liquid Glass / material surface.",
+    "onContentArea": {
+      "light": {
+        "01 - Bordered": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.08)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.16)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.04)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "02 - Bordered Tinted": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#0088FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0088FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "03 - Bordered Destructive": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#FF383C",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "#FF383C",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "#FF383C",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "04 - Prominent (Default)": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#0088FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "05 - Prominent (Default) Destructive": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#FF383C",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "#F52F32",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "#F52F32",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Controls": {
+          "Active, Off, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Off, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.19)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Off, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 01 - Idle": {
+            "fills": [
+              {
+                "color": "#0088FF",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.07)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0088FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Off, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Off, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.19)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Off, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, On, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.14)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, On, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.06)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.13)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, On, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Fills": {
+          "Default, 01 - Primary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.85)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 02 - Secondary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.5)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 03 - Tertiary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.25)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 04 - Quaternary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 05 - Quinary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 06 - Seximal": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 01 - Primary": {
+            "fills": [
+              {
+                "color": "#FFFFFF",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 02 - Secondary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.55)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 03 - Tertiary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.25)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 04 - Quaternary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 05 - Quinary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 06 - Seximal": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.025)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Input Fields": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#FFFFFF",
+                "blendMode": 0
+              }
+            ],
+            "borders": [
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "width": 1,
+                "style": "solid"
+              }
+            ]
+          },
+          "03 - Focus Ring": {
+            "borders": [
+              {
+                "color": "#0088FF",
+                "width": 3.5,
+                "style": "solid"
+              },
+              {
+                "color": "#0088FF",
+                "width": 1,
+                "style": "solid"
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.5)",
+                "blendMode": 0
+              }
+            ],
+            "borders": [
+              {
+                "color": "rgba(0, 0, 0, 0.04)",
+                "width": 1,
+                "style": "solid"
+              }
+            ]
+          }
+        },
+        "Knobs - Sliders": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#FFFFFF",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 1,
+                "blur": 5,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.1)"
+              }
+            ]
+          }
+        },
+        "Knobs - Toggle": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#FFFFFF",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 3,
+                "blur": 36,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.05)"
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0)",
+                "blendMode": 0
+              },
+              {
+                "color": "#FF0000",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 44,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 4,
+                "spread": -0.5,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": -0.25,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 1.75,
+                "y": 2.5,
+                "blur": 1,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": -1.75,
+                "y": -2.5,
+                "blur": 2,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(255, 255, 255, 0.1)"
+              }
+            ]
+          },
+          "03 - Clicked - Glow": {
+            "borders": [
+              {
+                "color": "#D9D9D9",
+                "width": 1,
+                "style": "solid"
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.45)",
+                "width": 0.5,
+                "style": "solid"
+              }
+            ]
+          },
+          "03 - Clicked - Shadow": {
+            "borders": [
+              {
+                "color": "#000000",
+                "width": 1,
+                "style": "solid"
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.65)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.45)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.35)",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 44,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 4,
+                "spread": -0.5,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": -0.25,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 1.75,
+                "y": 2.5,
+                "blur": 1,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": -1.75,
+                "y": -2.5,
+                "blur": 2,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(255, 255, 255, 0.1)"
+              }
+            ]
+          }
+        },
+        "Segmented Control": {
+          "Active, On, 01 - Idle": {
+            "fills": [
+              {
+                "color": "#0088FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0088FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.15)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0088FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Tracks": {
+          "Active, Filled, 01 - Idle": {
+            "fills": [
+              {
+                "color": "#0088FF",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Filled, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0088FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.08)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Filled, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.02)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Unfilled, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Unfilled, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.19)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Unfilled, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Filled, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Filled, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Unfilled, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Unfilled, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Tick Mark - Centerpoint, Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.85)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Tick Mark - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Tick Mark - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.25)",
+                "blendMode": 0
+              }
+            ]
+          }
+        }
+      },
+      "dark": {
+        "01 - Bordered": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.07)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.16)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.04)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "02 - Bordered Tinted": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.14)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.14)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.14)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "03 - Bordered Destructive": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#FF4245",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.14)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "#FF4245",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.14)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "#FF4245",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.14)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "04 - Prominent (Default)": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0A99FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0A99FF",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "05 - Prominent (Default) Destructive": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#FF4245",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "#FF4747",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "#FF4747",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Controls": {
+          "Active, Off, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Off, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.19)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Off, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 01 - Idle": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.08)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Off, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Off, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.19)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Off, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, On, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, On, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.19)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, On, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Fills": {
+          "Default, 01 - Primary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.85)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 02 - Secondary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.5)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 03 - Tertiary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.25)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 04 - Quaternary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 05 - Quinary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 06 - Seximal": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 01 - Primary": {
+            "fills": [
+              {
+                "color": "#FFFFFF",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 02 - Secondary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.55)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 03 - Tertiary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.25)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 04 - Quaternary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 05 - Quinary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 06 - Seximal": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.025)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Input Fields": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#1E1E1E",
+                "blendMode": 0
+              }
+            ],
+            "borders": [
+              {
+                "color": "rgba(255, 255, 255, 0.04)",
+                "width": 1,
+                "style": "solid"
+              }
+            ]
+          },
+          "03 - Focus Ring": {
+            "borders": [
+              {
+                "color": "#0091FF",
+                "width": 3.5,
+                "style": "solid"
+              },
+              {
+                "color": "#0091FF",
+                "width": 1,
+                "style": "solid"
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(30, 30, 30, 0.5)",
+                "blendMode": 0
+              }
+            ],
+            "borders": [
+              {
+                "color": "rgba(0, 0, 0, 0.04)",
+                "width": 1,
+                "style": "solid"
+              }
+            ]
+          }
+        },
+        "Knobs - Toggle": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.65)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.45)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.35)",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 44,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 4,
+                "spread": -0.5,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": -0.25,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 1.75,
+                "y": 2.5,
+                "blur": 1,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": -1.75,
+                "y": -2.5,
+                "blur": 2,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(255, 255, 255, 0.1)"
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0)",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 44,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 4,
+                "spread": -0.5,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": -0.25,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 1.75,
+                "y": 2.5,
+                "blur": 1,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": -1.75,
+                "y": -2.5,
+                "blur": 2,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(255, 255, 255, 0.1)"
+              }
+            ]
+          },
+          "03 - Clicked - Glow": {
+            "borders": [
+              {
+                "color": "rgba(0, 0, 0, 0.2)",
+                "width": 1,
+                "style": "solid"
+              }
+            ]
+          },
+          "03 - Clicked - Shadow": {
+            "borders": [
+              {
+                "color": "#000000",
+                "width": 1,
+                "style": "solid"
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.65)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.45)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.35)",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 44,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 4,
+                "spread": -0.5,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": -0.25,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 1.75,
+                "y": 2.5,
+                "blur": 1,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": -1.75,
+                "y": -2.5,
+                "blur": 2,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(255, 255, 255, 0.1)"
+              }
+            ]
+          }
+        },
+        "Segmented Control": {
+          "Active, On, 01 - Idle": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.04)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.14)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.04)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Tracks": {
+          "Active, Filled, 01 - Idle": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Filled, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.08)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Filled, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Unfilled, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Unfilled, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.19)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Unfilled, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Filled, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Filled, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Unfilled, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Unfilled, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Tick Mark - Centerpoint, Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.85)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Tick Mark - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Tick Mark - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.25)",
+                "blendMode": 0
+              }
+            ]
+          }
+        }
+      }
+    },
+    "onGlass": {
+      "light": {
+        "01 - Bordered": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.12)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.07)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.12)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.13)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.06)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.025)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "04 - Prominent (Default)": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.15)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "05 - Prominent (Default) Destructive": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#FF4747",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "#F52F32",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.15)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "#F52F32",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Controls": {
+          "Active, Off, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.15)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Off, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.19)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Off, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.02)"
+              }
+            ]
+          },
+          "Active, On, 01 - Idle": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.07)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Off, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.15)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Off, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.19)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Off, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, On, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.15)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, On, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#EBEBEB",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.13)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, On, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Fills": {
+          "Default, 01 - Primary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.85)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 02 - Secondary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.5)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 03 - Tertiary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.25)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 04 - Quaternary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 05 - Quinary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 06 - Seximal": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 01 - Primary": {
+            "fills": [
+              {
+                "color": "#FFFFFF",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 02 - Secondary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.55)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 03 - Tertiary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.25)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 04 - Quaternary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 05 - Quinary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 06 - Seximal": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.025)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Knobs - Toggle": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.65)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.45)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.35)",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 44,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 4,
+                "spread": -0.5,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": -0.25,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 1.75,
+                "y": 2.5,
+                "blur": 1,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": -1.75,
+                "y": -2.5,
+                "blur": 2,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(255, 255, 255, 0.1)"
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0)",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 44,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 4,
+                "spread": -0.5,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": -0.25,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 1.75,
+                "y": 2.5,
+                "blur": 1,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": -1.75,
+                "y": -2.5,
+                "blur": 2,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(255, 255, 255, 0.1)"
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.65)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.45)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.35)",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 44,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 4,
+                "spread": -0.5,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": -0.25,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 1.75,
+                "y": 2.5,
+                "blur": 1,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": -1.75,
+                "y": -2.5,
+                "blur": 2,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(255, 255, 255, 0.1)"
+              }
+            ]
+          }
+        },
+        "Segmented Control": {
+          "Active, On, 01 - Idle": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.15)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Tracks": {
+          "Active, Filled, 01 - Idle": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Filled, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.07)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Filled, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.02)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Unfilled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.2)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.07)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Filled, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.15)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Filled, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Unfilled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.2)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(0, 0, 0, 0.07)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Tick Mark - Centerpoint, Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.85)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Tick Mark - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Tick Mark - Idle": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.25)",
+                "blendMode": 0
+              }
+            ]
+          }
+        }
+      },
+      "dark": {
+        "01 - Bordered": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.12)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.12)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.13)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.06)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.025)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "04 - Prominent (Default)": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#0A99FF",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0078F0",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.14)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0A99FF",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "05 - Prominent (Default) Destructive": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "#F52F32",
+                "blendMode": 0
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "#FF4747",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.15)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "#FF4747",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Controls": {
+          "Active, Off, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.14)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Off, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.19)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Off, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 01 - Idle": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.08)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0091FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Off, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Off, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.19)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Off, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, On, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.14)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, On, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.06)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.13)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, On, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Fills": {
+          "Default, 01 - Primary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.85)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 02 - Secondary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.5)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 03 - Tertiary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.25)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 04 - Quaternary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 05 - Quinary": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Default, 06 - Seximal": {
+            "fills": [
+              {
+                "color": "rgba(0, 0, 0, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 01 - Primary": {
+            "fills": [
+              {
+                "color": "#FFFFFF",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 02 - Secondary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.55)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 03 - Tertiary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.25)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 04 - Quaternary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 05 - Quinary": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.05)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Selected 06 - Seximal": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.025)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Knobs - Toggle": {
+          "01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.65)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.45)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.35)",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 44,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 4,
+                "spread": -0.5,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": -0.25,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 1.75,
+                "y": 2.5,
+                "blur": 1,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": -1.75,
+                "y": -2.5,
+                "blur": 2,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(255, 255, 255, 0.1)"
+              }
+            ]
+          },
+          "03 - Clicked": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0)",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 44,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 4,
+                "spread": -0.5,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": -0.25,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 1.75,
+                "y": 2.5,
+                "blur": 1,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": -1.75,
+                "y": -2.5,
+                "blur": 2,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(255, 255, 255, 0.1)"
+              }
+            ]
+          },
+          "04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.65)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.45)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.35)",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 44,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.1)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 4,
+                "spread": -0.5,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": -0.25,
+                "color": "rgba(0, 0, 0, 0.05)"
+              },
+              {
+                "x": 1.75,
+                "y": 2.5,
+                "blur": 1,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": -1.75,
+                "y": -2.5,
+                "blur": 2,
+                "spread": -1.5,
+                "color": "#FFFFFF"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(255, 255, 255, 0.1)"
+              }
+            ]
+          }
+        },
+        "Segmented Control": {
+          "Active, On, 01 - Idle": {
+            "fills": [
+              {
+                "color": "#0A99FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.04)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0A99FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.14)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, On, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "#0A99FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.04)",
+                "blendMode": 0
+              }
+            ]
+          }
+        },
+        "Tracks": {
+          "Active, Filled, 01 - Idle": {
+            "fills": [
+              {
+                "color": "#0A99FF",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Filled, 03 - Clicked": {
+            "fills": [
+              {
+                "color": "#0A99FF",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.08)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Filled, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Active, Unfilled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.04)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Filled, 01 - Idle": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.22)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Filled, 04 - Disabled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.1)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Inactive, Unfilled": {
+            "fills": [
+              {
+                "color": "rgba(255, 255, 255, 0.04)",
+                "blendMode": 0
+              },
+              {
+                "color": "rgba(255, 255, 255, 0.03)",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Tick Mark - Centerpoint, Idle": {
+            "fills": [
+              {
+                "color": "#D9D9D9",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Tick Mark - Disabled": {
+            "fills": [
+              {
+                "color": "#1A1A1A",
+                "blendMode": 0
+              }
+            ]
+          },
+          "Tick Mark - Idle": {
+            "fills": [
+              {
+                "color": "#404040",
+                "blendMode": 0
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "component": {
+    "controlAppearance": {
+      "onContentArea": {
+        "light": {
+          "bordered": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "rgba(0, 0, 0, 0.08)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "rgba(0, 0, 0, 0.16)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "rgba(0, 0, 0, 0.04)",
+                  "blendMode": 0
+                }
+              ]
+            }
+          },
+          "tinted": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "#0088FF",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.1)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "#0091FF",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.1)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "#0088FF",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.1)",
+                  "blendMode": 0
+                }
+              ]
+            }
+          },
+          "destructiveBordered": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "#FF383C",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.1)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "#FF383C",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.1)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "#FF383C",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.1)",
+                  "blendMode": 0
+                }
+              ]
+            }
+          },
+          "prominent": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "#0088FF",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.03)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "#0078F0",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.1)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "#0078F0",
+                  "blendMode": 0
+                }
+              ]
+            }
+          },
+          "destructiveProminent": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "#FF383C",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "#F52F32",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.1)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "#F52F32",
+                  "blendMode": 0
+                }
+              ]
+            }
+          }
+        },
+        "dark": {
+          "bordered": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "rgba(255, 255, 255, 0.07)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "rgba(255, 255, 255, 0.16)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "rgba(255, 255, 255, 0.04)",
+                  "blendMode": 0
+                }
+              ]
+            }
+          },
+          "tinted": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "#0091FF",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.14)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "#0091FF",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.14)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "#0091FF",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.14)",
+                  "blendMode": 0
+                }
+              ]
+            }
+          },
+          "destructiveBordered": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "#FF4245",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.14)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "#FF4245",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.14)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "#FF4245",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.14)",
+                  "blendMode": 0
+                }
+              ]
+            }
+          },
+          "prominent": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "#0091FF",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "#0A99FF",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.1)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "#0A99FF",
+                  "blendMode": 0
+                }
+              ]
+            }
+          },
+          "destructiveProminent": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "#FF4245",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "#FF4747",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.1)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "#FF4747",
+                  "blendMode": 0
+                }
+              ]
+            }
+          }
+        }
+      },
+      "onGlass": {
+        "light": {
+          "bordered": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "rgba(0, 0, 0, 0.12)",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.07)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "rgba(0, 0, 0, 0.12)",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.13)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "rgba(0, 0, 0, 0.06)",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.025)",
+                  "blendMode": 0
+                }
+              ]
+            }
+          },
+          "prominent": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "#0078F0",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "#0078F0",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.15)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "#0078F0",
+                  "blendMode": 0
+                }
+              ]
+            }
+          },
+          "destructiveProminent": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "#FF4747",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "#F52F32",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(0, 0, 0, 0.15)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "#F52F32",
+                  "blendMode": 0
+                }
+              ]
+            }
+          }
+        },
+        "dark": {
+          "bordered": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "rgba(255, 255, 255, 0.12)",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.05)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "rgba(255, 255, 255, 0.12)",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.13)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "rgba(255, 255, 255, 0.06)",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.025)",
+                  "blendMode": 0
+                }
+              ]
+            }
+          },
+          "prominent": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "#0A99FF",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "#0078F0",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.14)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "#0A99FF",
+                  "blendMode": 0
+                }
+              ]
+            }
+          },
+          "destructiveProminent": {
+            "idle": {
+              "fills": [
+                {
+                  "color": "#F52F32",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "clicked": {
+              "fills": [
+                {
+                  "color": "#FF4747",
+                  "blendMode": 0
+                },
+                {
+                  "color": "rgba(255, 255, 255, 0.15)",
+                  "blendMode": 0
+                }
+              ]
+            },
+            "disabled": {
+              "fills": [
+                {
+                  "color": "#FF4747",
+                  "blendMode": 0
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "inputField": {
+      "light": {
+        "idle": {
+          "fills": [
+            {
+              "color": "#FFFFFF",
+              "blendMode": 0
+            }
+          ],
+          "borders": [
+            {
+              "color": "rgba(0, 0, 0, 0.05)",
+              "width": 1,
+              "style": "solid"
+            }
+          ]
+        },
+        "focus": {
+          "borders": [
+            {
+              "color": "#0088FF",
+              "width": 3.5,
+              "style": "solid"
+            },
+            {
+              "color": "#0088FF",
+              "width": 1,
+              "style": "solid"
+            }
+          ]
+        },
+        "disabled": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.5)",
+              "blendMode": 0
+            }
+          ],
+          "borders": [
+            {
+              "color": "rgba(0, 0, 0, 0.04)",
+              "width": 1,
+              "style": "solid"
+            }
+          ]
+        }
+      },
+      "dark": {
+        "idle": {
+          "fills": [
+            {
+              "color": "#1E1E1E",
+              "blendMode": 0
+            }
+          ],
+          "borders": [
+            {
+              "color": "rgba(255, 255, 255, 0.04)",
+              "width": 1,
+              "style": "solid"
+            }
+          ]
+        },
+        "focus": {
+          "borders": [
+            {
+              "color": "#0091FF",
+              "width": 3.5,
+              "style": "solid"
+            },
+            {
+              "color": "#0091FF",
+              "width": 1,
+              "style": "solid"
+            }
+          ]
+        },
+        "disabled": {
+          "fills": [
+            {
+              "color": "rgba(30, 30, 30, 0.5)",
+              "blendMode": 0
+            }
+          ],
+          "borders": [
+            {
+              "color": "rgba(0, 0, 0, 0.04)",
+              "width": 1,
+              "style": "solid"
+            }
+          ]
+        }
+      }
+    },
+    "track": {
+      "light": {
+        "filledIdle": {
+          "fills": [
+            {
+              "color": "#0088FF",
+              "blendMode": 0
+            }
+          ]
+        },
+        "filledClicked": {
+          "fills": [
+            {
+              "color": "#0088FF",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(0, 0, 0, 0.08)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "filledDisabled": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.02)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "unfilledIdle": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "unfilledClicked": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.19)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "unfilledDisabled": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "inactiveFilledIdle": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "inactiveUnfilledIdle": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "tickMark": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.25)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "tickMarkCenter": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.85)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "tickMarkDisabled": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        }
+      },
+      "dark": {
+        "filledIdle": {
+          "fills": [
+            {
+              "color": "#0091FF",
+              "blendMode": 0
+            }
+          ]
+        },
+        "filledClicked": {
+          "fills": [
+            {
+              "color": "#0091FF",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(255, 255, 255, 0.08)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "filledDisabled": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.03)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "unfilledIdle": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "unfilledClicked": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.19)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "unfilledDisabled": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "inactiveFilledIdle": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "inactiveUnfilledIdle": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "tickMark": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.25)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "tickMarkCenter": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.85)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "tickMarkDisabled": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        }
+      }
+    },
+    "knobToggle": {
+      "light": {
+        "idle": {
+          "fills": [
+            {
+              "color": "#FFFFFF",
+              "blendMode": 0
+            }
+          ],
+          "shadows": [
+            {
+              "x": 0,
+              "y": 3,
+              "blur": 36,
+              "spread": 0,
+              "color": "rgba(0, 0, 0, 0.05)"
+            }
+          ]
+        },
+        "clicked": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0)",
+              "blendMode": 0
+            },
+            {
+              "color": "#FF0000",
+              "blendMode": 0
+            }
+          ],
+          "shadows": [
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 44,
+              "spread": 0,
+              "color": "rgba(0, 0, 0, 0.1)"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 4,
+              "spread": -0.5,
+              "color": "rgba(0, 0, 0, 0.05)"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 1,
+              "spread": -0.25,
+              "color": "rgba(0, 0, 0, 0.05)"
+            },
+            {
+              "x": 1.75,
+              "y": 2.5,
+              "blur": 1,
+              "spread": -1.5,
+              "color": "#FFFFFF"
+            },
+            {
+              "x": -1.75,
+              "y": -2.5,
+              "blur": 2,
+              "spread": -1.5,
+              "color": "#FFFFFF"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 1,
+              "spread": 0,
+              "color": "rgba(255, 255, 255, 0.1)"
+            }
+          ]
+        },
+        "clickedGlow": {
+          "borders": [
+            {
+              "color": "#D9D9D9",
+              "width": 1,
+              "style": "solid"
+            },
+            {
+              "color": "rgba(255, 255, 255, 0.45)",
+              "width": 0.5,
+              "style": "solid"
+            }
+          ]
+        },
+        "clickedShadow": {
+          "borders": [
+            {
+              "color": "#000000",
+              "width": 1,
+              "style": "solid"
+            }
+          ]
+        },
+        "disabled": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.65)",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(255, 255, 255, 0.45)",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(255, 255, 255, 0.35)",
+              "blendMode": 0
+            }
+          ],
+          "shadows": [
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 44,
+              "spread": 0,
+              "color": "rgba(0, 0, 0, 0.1)"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 4,
+              "spread": -0.5,
+              "color": "rgba(0, 0, 0, 0.05)"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 1,
+              "spread": -0.25,
+              "color": "rgba(0, 0, 0, 0.05)"
+            },
+            {
+              "x": 1.75,
+              "y": 2.5,
+              "blur": 1,
+              "spread": -1.5,
+              "color": "#FFFFFF"
+            },
+            {
+              "x": -1.75,
+              "y": -2.5,
+              "blur": 2,
+              "spread": -1.5,
+              "color": "#FFFFFF"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 1,
+              "spread": 0,
+              "color": "rgba(255, 255, 255, 0.1)"
+            }
+          ]
+        }
+      },
+      "dark": {
+        "idle": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.65)",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(255, 255, 255, 0.45)",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(255, 255, 255, 0.35)",
+              "blendMode": 0
+            }
+          ],
+          "shadows": [
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 44,
+              "spread": 0,
+              "color": "rgba(0, 0, 0, 0.1)"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 4,
+              "spread": -0.5,
+              "color": "rgba(0, 0, 0, 0.05)"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 1,
+              "spread": -0.25,
+              "color": "rgba(0, 0, 0, 0.05)"
+            },
+            {
+              "x": 1.75,
+              "y": 2.5,
+              "blur": 1,
+              "spread": -1.5,
+              "color": "#FFFFFF"
+            },
+            {
+              "x": -1.75,
+              "y": -2.5,
+              "blur": 2,
+              "spread": -1.5,
+              "color": "#FFFFFF"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 1,
+              "spread": 0,
+              "color": "rgba(255, 255, 255, 0.1)"
+            }
+          ]
+        },
+        "clicked": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0)",
+              "blendMode": 0
+            }
+          ],
+          "shadows": [
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 44,
+              "spread": 0,
+              "color": "rgba(0, 0, 0, 0.1)"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 4,
+              "spread": -0.5,
+              "color": "rgba(0, 0, 0, 0.05)"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 1,
+              "spread": -0.25,
+              "color": "rgba(0, 0, 0, 0.05)"
+            },
+            {
+              "x": 1.75,
+              "y": 2.5,
+              "blur": 1,
+              "spread": -1.5,
+              "color": "#FFFFFF"
+            },
+            {
+              "x": -1.75,
+              "y": -2.5,
+              "blur": 2,
+              "spread": -1.5,
+              "color": "#FFFFFF"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 1,
+              "spread": 0,
+              "color": "rgba(255, 255, 255, 0.1)"
+            }
+          ]
+        },
+        "clickedGlow": {
+          "borders": [
+            {
+              "color": "rgba(0, 0, 0, 0.2)",
+              "width": 1,
+              "style": "solid"
+            }
+          ]
+        },
+        "clickedShadow": {
+          "borders": [
+            {
+              "color": "#000000",
+              "width": 1,
+              "style": "solid"
+            }
+          ]
+        },
+        "disabled": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.65)",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(255, 255, 255, 0.45)",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(255, 255, 255, 0.35)",
+              "blendMode": 0
+            }
+          ],
+          "shadows": [
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 44,
+              "spread": 0,
+              "color": "rgba(0, 0, 0, 0.1)"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 4,
+              "spread": -0.5,
+              "color": "rgba(0, 0, 0, 0.05)"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 1,
+              "spread": -0.25,
+              "color": "rgba(0, 0, 0, 0.05)"
+            },
+            {
+              "x": 1.75,
+              "y": 2.5,
+              "blur": 1,
+              "spread": -1.5,
+              "color": "#FFFFFF"
+            },
+            {
+              "x": -1.75,
+              "y": -2.5,
+              "blur": 2,
+              "spread": -1.5,
+              "color": "#FFFFFF"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 1,
+              "spread": 0,
+              "color": "rgba(255, 255, 255, 0.1)"
+            }
+          ]
+        }
+      }
+    },
+    "knobSlider": {
+      "light": {
+        "idle": {
+          "fills": [
+            {
+              "color": "#FFFFFF",
+              "blendMode": 0
+            }
+          ],
+          "shadows": [
+            {
+              "x": 0,
+              "y": 1,
+              "blur": 5,
+              "spread": 0,
+              "color": "rgba(0, 0, 0, 0.1)"
+            }
+          ]
+        }
+      },
+      "dark": {
+        "idle": {
+          "fills": [
+            {
+              "color": "#FFFFFF",
+              "blendMode": 0
+            }
+          ],
+          "shadows": [
+            {
+              "x": 0,
+              "y": 1,
+              "blur": 5,
+              "spread": 0,
+              "color": "rgba(0, 0, 0, 0.1)"
+            }
+          ]
+        },
+        "$note": "FALLBACK, not a source value: the kit defines no Dark 'Knobs - Sliders' group. Reuses the measured Light knob (white fill, y1 blur5 rgba(0,0,0,0.1) shadow), which is what macOS draws in both themes."
+      }
+    },
+    "segmentedControl": {
+      "light": {
+        "onIdle": {
+          "fills": [
+            {
+              "color": "#0088FF",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(0, 0, 0, 0.03)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "onClicked": {
+          "fills": [
+            {
+              "color": "#0088FF",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(0, 0, 0, 0.15)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "onDisabled": {
+          "fills": [
+            {
+              "color": "#0088FF",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(0, 0, 0, 0.03)",
+              "blendMode": 0
+            }
+          ]
+        }
+      },
+      "dark": {
+        "onIdle": {
+          "fills": [
+            {
+              "color": "#0091FF",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(255, 255, 255, 0.04)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "onClicked": {
+          "fills": [
+            {
+              "color": "#0091FF",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(255, 255, 255, 0.14)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "onDisabled": {
+          "fills": [
+            {
+              "color": "#0091FF",
+              "blendMode": 0
+            },
+            {
+              "color": "rgba(255, 255, 255, 0.04)",
+              "blendMode": 0
+            }
+          ]
+        }
+      }
+    },
+    "selectionLabel": {
+      "light": {
+        "default-Primary": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.85)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "default-Secondary": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.5)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "default-Tertiary": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.25)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "default-Quaternary": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "default-Quinary": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.05)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "default-Seximal": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.03)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "selected-Primary": {
+          "fills": [
+            {
+              "color": "#FFFFFF",
+              "blendMode": 0
+            }
+          ]
+        },
+        "selected-Secondary": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.55)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "selected-Tertiary": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.25)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "selected-Quaternary": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "selected-Quinary": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.05)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "selected-Seximal": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.025)",
+              "blendMode": 0
+            }
+          ]
+        }
+      },
+      "dark": {
+        "default-Primary": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.85)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "default-Secondary": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.5)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "default-Tertiary": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.25)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "default-Quaternary": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "default-Quinary": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.05)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "default-Seximal": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.03)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "selected-Primary": {
+          "fills": [
+            {
+              "color": "#FFFFFF",
+              "blendMode": 0
+            }
+          ]
+        },
+        "selected-Secondary": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.55)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "selected-Tertiary": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.25)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "selected-Quaternary": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.1)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "selected-Quinary": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.05)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "selected-Seximal": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.025)",
+              "blendMode": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "material": {
+    "light": {
+      "Ultra Thin": "rgba(236, 236, 236, 0.38)",
+      "Thin": "rgba(236, 236, 236, 0.5)",
+      "Regular": "rgba(236, 236, 236, 0.63)",
+      "Thick": "rgba(236, 236, 236, 0.76)",
+      "Ultra Thick": "rgba(236, 236, 236, 0.88)"
+    },
+    "dark": {
+      "Ultra Thin": "rgba(41, 41, 41, 0.4)",
+      "Thin": "rgba(41, 41, 41, 0.49)",
+      "Regular": "rgba(44, 44, 44, 0.61)",
+      "Thick": "rgba(44, 44, 44, 0.71)",
+      "Ultra Thick": "rgba(44, 44, 44, 0.82)"
+    }
+  },
+  "glass": {
+    "light": {
+      "Dock": {
+        "fills": [
+          {
+            "color": "rgba(77, 77, 77, 0.3)",
+            "blendMode": 0
+          },
+          {
+            "color": "rgba(26, 26, 26, 0.1)",
+            "blendMode": 0
+          },
+          {
+            "color": "rgba(255, 255, 255, 0.08)",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 0.5,
+            "color": "rgba(0, 0, 0, 0.25)"
+          },
+          {
+            "x": 0,
+            "y": -12,
+            "blur": 12,
+            "spread": -12,
+            "color": "rgba(22, 22, 22, 0.7)"
+          },
+          {
+            "x": 1,
+            "y": 16,
+            "blur": 16,
+            "spread": -16,
+            "color": "#161616"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 0.5,
+            "spread": -0.5,
+            "color": "#FFFFFF"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 0.5,
+            "spread": -0.5,
+            "color": "#FFFFFF"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 0.5,
+            "spread": -0.5,
+            "color": "rgba(255, 255, 255, 0.1)"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 0.5,
+            "spread": -0.5,
+            "color": "rgba(255, 255, 255, 0.1)"
+          }
+        ]
+      },
+      "Menus": {
+        "fills": [
+          {
+            "color": "rgba(230, 230, 230, 0.55)",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 24,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.3)"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 0.5,
+            "color": "rgba(0, 0, 0, 0.2)"
+          },
+          {
+            "x": 0,
+            "y": -4,
+            "blur": 8,
+            "spread": -4,
+            "color": "#0D0D0D"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 8,
+            "spread": -4,
+            "color": "#0D0D0D"
+          },
+          {
+            "x": 0,
+            "y": -0.5,
+            "blur": 0,
+            "spread": 0,
+            "color": "#262626"
+          },
+          {
+            "x": 0,
+            "y": 0.5,
+            "blur": 0,
+            "spread": 0,
+            "color": "#262626"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 1,
+            "color": "rgba(102, 102, 102, 0.15)"
+          }
+        ]
+      },
+      "Notification": {
+        "fills": [
+          {
+            "color": "rgba(191, 191, 191, 0.25)",
+            "blendMode": 0
+          },
+          {
+            "color": "#1A1A1A",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 16,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.1)"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0.3,
+            "spread": 0.3,
+            "color": "#ABABAB"
+          },
+          {
+            "x": 0,
+            "y": -6,
+            "blur": 4,
+            "spread": -6,
+            "color": "#222222"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "blur": 4,
+            "spread": -6,
+            "color": "#222222"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 1.5,
+            "spread": -1,
+            "color": "#676767"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 1.5,
+            "spread": -1,
+            "color": "#676767"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "blur": 0.2,
+            "spread": -1.2,
+            "color": "rgba(255, 255, 255, 0.2)"
+          }
+        ]
+      },
+      "Regular - Large": {
+        "fills": [
+          {
+            "color": "rgba(255, 255, 255, 0.7)",
+            "blendMode": 0
+          },
+          {
+            "color": "rgba(191, 191, 191, 0.1)",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 18,
+            "blur": 46,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.25)"
+          },
+          {
+            "x": 0,
+            "y": -4,
+            "blur": 8,
+            "spread": -4,
+            "color": "#272727"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 8,
+            "spread": -4,
+            "color": "#272727"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 1.5,
+            "spread": -0.5,
+            "color": "#272727"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 1.5,
+            "spread": -0.5,
+            "color": "#272727"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "blur": 0.25,
+            "spread": -1.5,
+            "color": "#FFFFFF"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0.3,
+            "spread": 0.3,
+            "color": "rgba(219, 219, 219, 0.5)"
+          },
+          {
+            "x": 1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#DBDBDB"
+          },
+          {
+            "x": -1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#DBDBDB"
+          }
+        ]
+      },
+      "Regular - Medium": {
+        "fills": [
+          {
+            "color": "rgba(255, 255, 255, 0.7)",
+            "blendMode": 0
+          },
+          {
+            "color": "rgba(191, 191, 191, 0.1)",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 18,
+            "blur": 46,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.25)"
+          },
+          {
+            "x": 0,
+            "y": -4,
+            "blur": 2,
+            "spread": -4,
+            "color": "#272727"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 8,
+            "spread": -4,
+            "color": "#272727"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 1.5,
+            "spread": -0.5,
+            "color": "#272727"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 1.5,
+            "spread": -0.5,
+            "color": "#272727"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "blur": 0.25,
+            "spread": -1.2,
+            "color": "#FFFFFF"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0.3,
+            "spread": 0.3,
+            "color": "#DBDBDB"
+          },
+          {
+            "x": -1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#DBDBDB"
+          },
+          {
+            "x": 1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#DBDBDB"
+          }
+        ]
+      },
+      "Regular - Small": {
+        "fills": [
+          {
+            "color": "rgba(0, 0, 0, 0.25)",
+            "blendMode": 0
+          },
+          {
+            "color": "rgba(255, 255, 255, 0.25)",
+            "blendMode": 0
+          },
+          {
+            "color": "rgba(68, 68, 68, 0.6)",
+            "blendMode": 0
+          },
+          {
+            "color": "rgba(248, 248, 248, 0.2)",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 20,
+            "y": 0,
+            "blur": 20,
+            "spread": -30,
+            "color": "#D9D9D9"
+          },
+          {
+            "x": -20,
+            "y": 0,
+            "blur": 20,
+            "spread": -30,
+            "color": "#D9D9D9"
+          },
+          {
+            "x": 0,
+            "y": -4,
+            "blur": 0.5,
+            "spread": -4,
+            "color": "#666666"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 0.5,
+            "spread": -4,
+            "color": "#666666"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 0,
+            "spread": 0,
+            "color": "#171717"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 0,
+            "spread": 0,
+            "color": "#171717"
+          },
+          {
+            "x": 0,
+            "y": 40,
+            "blur": 30,
+            "spread": -40,
+            "color": "#E6E6E6"
+          },
+          {
+            "x": 0,
+            "y": -40,
+            "blur": 10,
+            "spread": -40,
+            "color": "#282828"
+          },
+          {
+            "x": 0,
+            "y": 40,
+            "blur": 10,
+            "spread": -40,
+            "color": "#282828"
+          },
+          {
+            "x": 0,
+            "y": 8,
+            "blur": 15,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.02)"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 0.5,
+            "color": "#DBDBDB"
+          },
+          {
+            "x": -1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#DBDBDB"
+          },
+          {
+            "x": 1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#DBDBDB"
+          }
+        ]
+      },
+      "Regular - Small - Inactive": {
+        "fills": [
+          {
+            "color": "rgba(0, 0, 0, 0.02)",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 0.5,
+            "color": "#EBEBEB"
+          },
+          {
+            "x": -0.75,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.25,
+            "color": "#F2F2F2"
+          },
+          {
+            "x": 0.75,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.25,
+            "color": "#F2F2F2"
+          }
+        ]
+      },
+      "Regular - Small - Tinted": {
+        "fills": [
+          {
+            "color": "rgba(255, 255, 255, 0.96)",
+            "blendMode": 0
+          },
+          {
+            "color": "#FF383C",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 20,
+            "y": 0,
+            "blur": 20,
+            "spread": -30,
+            "color": "#D9D9D9"
+          },
+          {
+            "x": -20,
+            "y": 0,
+            "blur": 20,
+            "spread": -30,
+            "color": "#D9D9D9"
+          },
+          {
+            "x": 0,
+            "y": -4,
+            "blur": 0.5,
+            "spread": -4,
+            "color": "#999999"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 0.5,
+            "spread": -4,
+            "color": "#999999"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 0,
+            "spread": 0,
+            "color": "#262626"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 0,
+            "spread": 0,
+            "color": "#262626"
+          },
+          {
+            "x": 0,
+            "y": -40,
+            "blur": 10,
+            "spread": -40,
+            "color": "#111111"
+          },
+          {
+            "x": 0,
+            "y": 40,
+            "blur": 10,
+            "spread": -40,
+            "color": "#111111"
+          },
+          {
+            "x": 0,
+            "y": 8,
+            "blur": 15,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.04)"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 0.5,
+            "color": "#DBDBDB"
+          },
+          {
+            "x": -1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#DBDBDB"
+          },
+          {
+            "x": 1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#DBDBDB"
+          }
+        ]
+      }
+    },
+    "dark": {
+      "Dock": {
+        "fills": [
+          {
+            "color": "rgba(69, 69, 69, 0.5)",
+            "blendMode": 0
+          },
+          {
+            "color": "rgba(26, 26, 26, 0.1)",
+            "blendMode": 0
+          },
+          {
+            "color": "rgba(255, 255, 255, 0.08)",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 0.5,
+            "color": "rgba(0, 0, 0, 0.25)"
+          },
+          {
+            "x": 0,
+            "y": -12,
+            "blur": 12,
+            "spread": -12,
+            "color": "rgba(22, 22, 22, 0.7)"
+          },
+          {
+            "x": 1,
+            "y": 16,
+            "blur": 16,
+            "spread": -16,
+            "color": "#161616"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 0.5,
+            "spread": -0.5,
+            "color": "#FFFFFF"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 0.5,
+            "spread": -0.5,
+            "color": "#FFFFFF"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 0.5,
+            "spread": -0.5,
+            "color": "rgba(255, 255, 255, 0.1)"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 0.5,
+            "spread": -0.5,
+            "color": "rgba(255, 255, 255, 0.1)"
+          }
+        ]
+      },
+      "Menus": {
+        "fills": [
+          {
+            "color": "rgba(90, 90, 90, 0.5)",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 24,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.3)"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 0.5,
+            "color": "rgba(0, 0, 0, 0.8)"
+          },
+          {
+            "x": 0,
+            "y": -4,
+            "blur": 8,
+            "spread": -4,
+            "color": "#0D0D0D"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 8,
+            "spread": -4,
+            "color": "#0D0D0D"
+          },
+          {
+            "x": 0,
+            "y": -0.5,
+            "blur": 0,
+            "spread": 0,
+            "color": "#262626"
+          },
+          {
+            "x": 0,
+            "y": 0.5,
+            "blur": 0,
+            "spread": 0,
+            "color": "#262626"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 1,
+            "color": "rgba(102, 102, 102, 0.4)"
+          }
+        ]
+      },
+      "Notification": {
+        "fills": [
+          {
+            "color": "rgba(102, 102, 102, 0.1)",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 16,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.1)"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0.3,
+            "spread": 0.3,
+            "color": "#ABABAB"
+          },
+          {
+            "x": 0,
+            "y": -6,
+            "blur": 4,
+            "spread": -6,
+            "color": "#222222"
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "blur": 4,
+            "spread": -6,
+            "color": "#222222"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 1.5,
+            "spread": -1,
+            "color": "#676767"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 1.5,
+            "spread": -1,
+            "color": "#676767"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "blur": 0.2,
+            "spread": -1.2,
+            "color": "rgba(255, 255, 255, 0.2)"
+          }
+        ]
+      },
+      "Regular - Large": {
+        "fills": [
+          {
+            "color": "rgba(26, 26, 26, 0.5)",
+            "blendMode": 0
+          },
+          {
+            "color": "rgba(26, 26, 26, 0.5)",
+            "blendMode": 0
+          },
+          {
+            "color": "#1A1A1A",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 18,
+            "blur": 48,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.45)"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0.3,
+            "spread": 0.3,
+            "color": "rgba(166, 166, 166, 0.8)"
+          },
+          {
+            "x": 0,
+            "y": -4,
+            "blur": 8,
+            "spread": -4,
+            "color": "#343434"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 8,
+            "spread": -4,
+            "color": "#343434"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 1.5,
+            "spread": -0.5,
+            "color": "#676767"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 1.5,
+            "spread": -0.5,
+            "color": "#676767"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "blur": 0.2,
+            "spread": -1.2,
+            "color": "rgba(255, 255, 255, 0.2)"
+          },
+          {
+            "x": 1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#A6A6A6"
+          },
+          {
+            "x": -1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#A6A6A6"
+          }
+        ]
+      },
+      "Regular - Medium": {
+        "fills": [
+          {
+            "color": "rgba(26, 26, 26, 0.5)",
+            "blendMode": 0
+          },
+          {
+            "color": "rgba(26, 26, 26, 0.9)",
+            "blendMode": 0
+          },
+          {
+            "color": "#1A1A1A",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 18,
+            "blur": 48,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.45)"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0.3,
+            "spread": 0.3,
+            "color": "rgba(166, 166, 166, 0.8)"
+          },
+          {
+            "x": 0,
+            "y": -4,
+            "blur": 8,
+            "spread": -4,
+            "color": "#343434"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 8,
+            "spread": -4,
+            "color": "#343434"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 1.5,
+            "spread": -0.5,
+            "color": "#676767"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 1.5,
+            "spread": -0.5,
+            "color": "#676767"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "blur": 0.2,
+            "spread": -1.2,
+            "color": "rgba(255, 255, 255, 0.2)"
+          },
+          {
+            "x": 1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#A6A6A6"
+          },
+          {
+            "x": -1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#A6A6A6"
+          }
+        ]
+      },
+      "Regular - Small": {
+        "fills": [
+          {
+            "color": "#000000",
+            "blendMode": 0
+          },
+          {
+            "color": "rgba(153, 153, 153, 0.17)",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 20,
+            "y": 0,
+            "blur": 20,
+            "spread": -30,
+            "color": "#B2B2B2"
+          },
+          {
+            "x": -20,
+            "y": 0,
+            "blur": 20,
+            "spread": -30,
+            "color": "#B2B2B2"
+          },
+          {
+            "x": 0,
+            "y": -4,
+            "blur": 0.5,
+            "spread": -4,
+            "color": "#666666"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 0.5,
+            "spread": -4,
+            "color": "#666666"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 0,
+            "spread": 0,
+            "color": "#171717"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 0,
+            "spread": 0,
+            "color": "#171717"
+          },
+          {
+            "x": 0,
+            "y": 8,
+            "blur": 15,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.04)"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 0.5,
+            "color": "#A6A6A6"
+          },
+          {
+            "x": -1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#A6A6A6"
+          },
+          {
+            "x": 1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#A6A6A6"
+          },
+          {
+            "x": 0,
+            "y": -40,
+            "blur": 10,
+            "spread": -40,
+            "color": "#1A1A1A"
+          },
+          {
+            "x": 0,
+            "y": 40,
+            "blur": 10,
+            "spread": -40,
+            "color": "#1A1A1A"
+          }
+        ]
+      },
+      "Regular - Small - Inactive": {
+        "fills": [
+          {
+            "color": "rgba(255, 255, 255, 0.05)",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 0.5,
+            "color": "#E6E6E6"
+          },
+          {
+            "x": -1,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.5,
+            "color": "#CCCCCC"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.5,
+            "color": "#CCCCCC"
+          }
+        ]
+      },
+      "Regular - Small - Tint New": {
+        "fills": [
+          {
+            "color": "rgba(255, 255, 255, 0.96)",
+            "blendMode": 0
+          },
+          {
+            "color": "#FF383C",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 20,
+            "y": 0,
+            "blur": 20,
+            "spread": -30,
+            "color": "#B2B2B2"
+          },
+          {
+            "x": -20,
+            "y": 0,
+            "blur": 20,
+            "spread": -30,
+            "color": "#B2B2B2"
+          },
+          {
+            "x": 0,
+            "y": -4,
+            "blur": 0.5,
+            "spread": -4,
+            "color": "#999999"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 0.5,
+            "spread": -4,
+            "color": "#999999"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 0,
+            "spread": 0,
+            "color": "#262626"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 0,
+            "spread": 0,
+            "color": "#262626"
+          },
+          {
+            "x": 0,
+            "y": 8,
+            "blur": 15,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.04)"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 0.5,
+            "color": "#D9D9D9"
+          },
+          {
+            "x": -1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#CCCCCC"
+          },
+          {
+            "x": 1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#CCCCCC"
+          },
+          {
+            "x": 0,
+            "y": -40,
+            "blur": 10,
+            "spread": -40,
+            "color": "#111111"
+          },
+          {
+            "x": 0,
+            "y": 40,
+            "blur": 10,
+            "spread": -40,
+            "color": "#111111"
+          }
+        ]
+      },
+      "Regular - Small - Tinted": {
+        "fills": [
+          {
+            "color": "#000000",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 20,
+            "y": 0,
+            "blur": 20,
+            "spread": -30,
+            "color": "#D9D9D9"
+          },
+          {
+            "x": -20,
+            "y": 0,
+            "blur": 20,
+            "spread": -30,
+            "color": "#D9D9D9"
+          },
+          {
+            "x": 0,
+            "y": -4,
+            "blur": 0.5,
+            "spread": -4,
+            "color": "#999999"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "blur": 0.5,
+            "spread": -4,
+            "color": "#999999"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "blur": 0,
+            "spread": 0,
+            "color": "#262626"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "blur": 0,
+            "spread": 0,
+            "color": "#262626"
+          },
+          {
+            "x": 0,
+            "y": -40,
+            "blur": 10,
+            "spread": -40,
+            "color": "#111111"
+          },
+          {
+            "x": 0,
+            "y": 40,
+            "blur": 10,
+            "spread": -40,
+            "color": "#111111"
+          },
+          {
+            "x": 0,
+            "y": 8,
+            "blur": 15,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.04)"
+          },
+          {
+            "x": -1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#E6E6E6"
+          },
+          {
+            "x": 1.25,
+            "y": 0,
+            "blur": 0,
+            "spread": -0.75,
+            "color": "#E6E6E6"
+          }
+        ]
+      }
+    }
+  },
+  "surface": {
+    "window": {
+      "light": {
+        "With Sidebar": {
+          "Active": {
+            "fills": [
+              {
+                "color": "#FFFFFF",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 36,
+                "blur": 100,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.4)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.8)"
+              }
+            ]
+          },
+          "Inactive": {
+            "fills": [
+              {
+                "color": "#FFFFFF",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 16,
+                "blur": 32,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.2)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.8)"
+              }
+            ]
+          }
+        },
+        "No Sidebar": {
+          "Active": {
+            "fills": [
+              {
+                "color": "#FFFFFF",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 36,
+                "blur": 100,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.4)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.8)"
+              }
+            ]
+          },
+          "Inactive": {
+            "fills": [
+              {
+                "color": "#FFFFFF",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 16,
+                "blur": 32,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.2)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.8)"
+              }
+            ]
+          }
+        }
+      },
+      "dark": {
+        "With Sidebar": {
+          "Active": {
+            "fills": [
+              {
+                "color": "#000000",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 36,
+                "blur": 100,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.4)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.8)"
+              }
+            ]
+          },
+          "Inactive": {
+            "fills": [
+              {
+                "color": "#000000",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 16,
+                "blur": 32,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.2)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.8)"
+              }
+            ]
+          }
+        },
+        "No Sidebar": {
+          "Active": {
+            "fills": [
+              {
+                "color": "#1E1E1E",
+                "blendMode": 0
+              }
+            ],
+            "borders": [
+              {
+                "color": "rgba(255, 255, 255, 0.2)",
+                "width": 1,
+                "style": "solid"
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 16,
+                "blur": 33,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.4)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.8)"
+              }
+            ]
+          },
+          "Inactive": {
+            "fills": [
+              {
+                "color": "#1E1E1E",
+                "blendMode": 0
+              }
+            ],
+            "shadows": [
+              {
+                "x": 0,
+                "y": 16,
+                "blur": 32,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.2)"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "blur": 1,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.8)"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "panel": {
+      "light": {
+        "fills": [
+          {
+            "color": "#FFFFFF",
+            "blendMode": 0
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 5,
+            "blur": 20,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.3)"
+          }
+        ]
+      },
+      "dark": {
+        "fills": [
+          {
+            "color": "#1E1E1E",
+            "blendMode": 0
+          }
+        ],
+        "borders": [
+          {
+            "color": "rgba(255, 255, 255, 0.2)",
+            "width": 1,
+            "style": "solid"
+          }
+        ],
+        "shadows": [
+          {
+            "x": 0,
+            "y": 16,
+            "blur": 33,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.4)"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "blur": 1,
+            "spread": 0,
+            "color": "rgba(0, 0, 0, 0.8)"
+          }
+        ]
+      }
+    }
+  },
+  "global": {
+    "focusRing": [
+      {
+        "color": "rgba(0, 136, 255, 0.25)",
+        "width": 3.5,
+        "style": "solid"
+      },
+      {
+        "color": "rgba(0, 136, 255, 0.15)",
+        "width": 1,
+        "style": "solid"
+      }
+    ],
+    "colorAreaOutline": [
+      {
+        "color": "rgba(0, 0, 0, 0.1)",
+        "width": 0.5,
+        "style": "solid"
+      }
+    ],
+    "glyph": {
+      "light": {
+        "Colored - 1 Idle": {
+          "fills": [
+            {
+              "color": "#0088FF",
+              "blendMode": 0
+            }
+          ],
+          "shadows": [
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 0,
+              "spread": 10,
+              "color": "rgba(0, 0, 0, 0.18)"
+            }
+          ]
+        },
+        "Colored - 4 Disabled": {
+          "fills": [
+            {
+              "color": "#0088FF",
+              "blendMode": 0
+            }
+          ],
+          "shadows": [
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 0,
+              "spread": 10,
+              "color": "rgba(0, 0, 0, 0.18)"
+            }
+          ]
+        },
+        "Neutral - 1 Idle": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.7)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "Neutral - 4 Disabled": {
+          "fills": [
+            {
+              "color": "rgba(0, 0, 0, 0.22)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "Primary - 1 Idle": {
+          "fills": [
+            {
+              "color": "#FFFFFF",
+              "blendMode": 0
+            }
+          ]
+        },
+        "Primary - 4 Disabled": {
+          "fills": [
+            {
+              "color": "#FFFFFF",
+              "blendMode": 0
+            }
+          ]
+        }
+      },
+      "dark": {
+        "Colored - 1 Idle": {
+          "fills": [
+            {
+              "color": "#0091FF",
+              "blendMode": 0
+            }
+          ],
+          "shadows": [
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 0,
+              "spread": 10,
+              "color": "rgba(255, 255, 255, 0.18)"
+            }
+          ]
+        },
+        "Colored - 4 Disabled": {
+          "fills": [
+            {
+              "color": "#0091FF",
+              "blendMode": 0
+            }
+          ],
+          "shadows": [
+            {
+              "x": 0,
+              "y": 0,
+              "blur": 0,
+              "spread": 10,
+              "color": "rgba(0, 0, 0, 0.18)"
+            }
+          ]
+        },
+        "Neutral - 1 Idle": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.7)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "Neutral - 4 Disabled": {
+          "fills": [
+            {
+              "color": "rgba(255, 255, 255, 0.22)",
+              "blendMode": 0
+            }
+          ]
+        },
+        "Primary - 1 Idle": {
+          "fills": [
+            {
+              "color": "#FFFFFF",
+              "blendMode": 0
+            }
+          ]
+        },
+        "Primary - 4 Disabled": {
+          "fills": [
+            {
+              "color": "#FFFFFF",
+              "blendMode": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "metric": {
+    "$note": "Measured from the Sketch symbols. Web equivalents in px at 1x (macOS points == CSS px).",
+    "controlHeight": {
+      "mini": 16,
+      "small": 20,
+      "regular": 24,
+      "large": 28,
+      "xlarge": 36
+    },
+    "controlFontSize": {
+      "mini": 10,
+      "small": 11,
+      "regular": 13,
+      "large": 13,
+      "xlarge": 13
+    },
+    "controlLineHeight": {
+      "mini": 13,
+      "small": 14,
+      "regular": 16,
+      "large": 16,
+      "xlarge": 16
+    },
+    "controlPaddingX": {
+      "mini": 7,
+      "small": 10,
+      "regular": 16,
+      "large": 16,
+      "xlarge": 16
+    },
+    "hitTargetMin": 24,
+    "radius": {
+      "control": {
+        "mini": 4,
+        "small": 5,
+        "regular": 6,
+        "large": 7,
+        "xlarge": 9
+      },
+      "button": {
+        "mini": 4,
+        "small": 5,
+        "regular": 6,
+        "large": "pill",
+        "xlarge": "pill"
+      },
+      "well": {
+        "mini": 4,
+        "small": 5,
+        "regular": 6,
+        "large": 7,
+        "xlarge": 9
+      },
+      "checkbox": {
+        "mini": 3.5,
+        "small": 4.5,
+        "regular": 5.5,
+        "large": 6.5,
+        "xlarge": 6.5
+      },
+      "menu": 8,
+      "tooltip": 0,
+      "groupBox": 12,
+      "window": 16,
+      "popover": 20,
+      "notification": 20,
+      "alert": 26,
+      "pill": 9999
+    },
+    "toggle": {
+      "checkboxRow": {
+        "mini": 14,
+        "small": 18,
+        "regular": 24,
+        "large": 28,
+        "xlarge": 36
+      },
+      "checkboxBox": 16,
+      "switchWidth": {
+        "mini": 36,
+        "small": 44,
+        "regular": 54,
+        "large": 64,
+        "xlarge": 80
+      },
+      "switchHeight": {
+        "mini": 16,
+        "small": 20,
+        "regular": 24,
+        "large": 28,
+        "xlarge": 36
+      },
+      "switchKnobWidth": {
+        "mini": 21,
+        "small": 26,
+        "regular": 32,
+        "large": 38,
+        "xlarge": 47
+      },
+      "switchKnobHeight": {
+        "mini": 13,
+        "small": 16,
+        "regular": 20,
+        "large": 24,
+        "xlarge": 30
+      },
+      "switchKnobInset": {
+        "mini": 1.5,
+        "small": 2,
+        "regular": 2,
+        "large": 2,
+        "xlarge": 3
+      },
+      "switchKnobTravel": {
+        "mini": 12,
+        "small": 14,
+        "regular": 18,
+        "large": 22,
+        "xlarge": 27
+      }
+    },
+    "progress": {
+      "barSmall": 6,
+      "barRegular": 10,
+      "spinnerSmall": 16,
+      "spinnerRegular": 32
+    },
+    "cornerSmoothing": 0.6,
+    "fontWeight": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "heavy": 800
+    }
+  },
+  "shadow": {
+    "windowActive": {
+      "light": [
+        {
+          "x": 0,
+          "y": 36,
+          "blur": 100,
+          "spread": 0,
+          "color": "rgba(0, 0, 0, 0.4)"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "blur": 1,
+          "spread": 0,
+          "color": "rgba(0, 0, 0, 0.8)"
+        }
+      ],
+      "dark": [
+        {
+          "x": 0,
+          "y": 16,
+          "blur": 33,
+          "spread": 0,
+          "color": "rgba(0, 0, 0, 0.4)"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "blur": 1,
+          "spread": 0,
+          "color": "rgba(0, 0, 0, 0.8)"
+        }
+      ]
+    },
+    "windowInactive": {
+      "light": [
+        {
+          "x": 0,
+          "y": 16,
+          "blur": 32,
+          "spread": 0,
+          "color": "rgba(0, 0, 0, 0.2)"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "blur": 1,
+          "spread": 0,
+          "color": "rgba(0, 0, 0, 0.8)"
+        }
+      ],
+      "dark": [
+        {
+          "x": 0,
+          "y": 16,
+          "blur": 32,
+          "spread": 0,
+          "color": "rgba(0, 0, 0, 0.2)"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "blur": 1,
+          "spread": 0,
+          "color": "rgba(0, 0, 0, 0.8)"
+        }
+      ]
+    },
+    "panel": {
+      "light": [
+        {
+          "x": 0,
+          "y": 5,
+          "blur": 20,
+          "spread": 0,
+          "color": "rgba(0, 0, 0, 0.3)"
+        }
+      ],
+      "dark": [
+        {
+          "x": 0,
+          "y": 16,
+          "blur": 33,
+          "spread": 0,
+          "color": "rgba(0, 0, 0, 0.4)"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "blur": 1,
+          "spread": 0,
+          "color": "rgba(0, 0, 0, 0.8)"
+        }
+      ]
+    }
+  },
+  "blur": {
+    "$note": "Backdrop blur radii, measured from the Sketch layer blurs (type 3 and 4 are background/backdrop blurs; type 0 is a Gaussian glow and is not listed here). Values are px. The five material weights record NO blur radius anywhere in the kit - --mac-blur-material-* below is a monotonic approximation over the measured fill alphas, not a source value.",
+    "window": {
+      "light": 100,
+      "dark": 80
+    },
+    "windowInactive": {
+      "light": 100,
+      "dark": 70
+    },
+    "sidebar": {
+      "light": 100,
+      "dark": 80
+    },
+    "sidebarInactive": {
+      "light": 100,
+      "dark": 70
+    },
+    "toolbar": 6,
+    "menu": 20,
+    "menuBarItem": 30,
+    "popover": 30,
+    "notification": {
+      "light": 15,
+      "dark": 10
+    },
+    "scrollEdge": 6,
+    "scrollEdgeSoft": 100,
+    "material": {
+      "ultraThin": 20,
+      "thin": 30,
+      "regular": 40,
+      "thick": 50,
+      "ultraThick": 60
+    }
+  },
+  "motion": {
+    "$note": "macOS uses short, decelerating transitions. These are the conventional web equivalents for the kit's interactions; the Sketch file does not encode durations.",
+    "duration": {
+      "instant": "80ms",
+      "fast": "130ms",
+      "base": "200ms",
+      "slow": "300ms",
+      "panel": "350ms"
+    },
+    "easing": {
+      "standard": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "out": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+      "spring": "cubic-bezier(0.34, 1.4, 0.64, 1)"
+    }
+  }
+}
